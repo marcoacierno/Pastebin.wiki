@@ -8,7 +8,7 @@ Classe pronta:
 ```
 package com.revonline.pastebin;
 
-public class SpecialKeys {`
+public class SpecialKeys {
   public static final String DEV_KEY = "";
 }
 ```
